@@ -27,7 +27,7 @@ $(VENV):
 install: $(VENV) ## Install the development tools.
 	$(UV) pip install --python $(VENV)/bin/python \
 		"fastapi>=0.110" "uvicorn>=0.27" "aiohttp>=3.9" "pydantic>=2.6" \
-		"pytest>=8.0" "pytest-asyncio>=0.23" "httpx>=0.27" "ruff>=0.4" "mypy>=1.10"
+		"pytest>=9.0.3" "pytest-asyncio>=1.3" "httpx>=0.27" "ruff>=0.4" "mypy>=1.10"
 
 .PHONY: test
 test: test-bridge test-ha ## Run every test suite.
